@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  --color-bg: #1a1a0e;
+  --color-surface: #242418;
+  --color-border: #3d3d2a;
+  --color-green: #00ff41;
+  --color-green-dim: #00cc33;
+  --color-amber: #ffb000;
+  --color-red: #ff4444;
+  --color-text: #d4d4aa;
+  --color-text-dim: #8a8a6a;
+  --font-mono: 'Share Tech Mono', monospace;
+  --font-body: 'Roboto', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Ant Design theme overrides */
+.ant-btn-primary {
+  background: var(--color-green-dim) !important;
+  border-color: var(--color-green) !important;
+  color: #000 !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.ant-btn-primary:hover {
+  background: var(--color-green) !important;
+}
+
+.ant-btn-default {
+  background: var(--color-surface) !important;
+  border-color: var(--color-border) !important;
+  color: var(--color-text) !important;
+}
+
+.ant-btn-default:hover {
+  border-color: var(--color-green-dim) !important;
+  color: var(--color-green) !important;
+}
+
+.ant-card {
+  background: var(--color-surface) !important;
+  border-color: var(--color-border) !important;
+}
+
+.ant-card .ant-card-head {
+  color: var(--color-green) !important;
+  border-color: var(--color-border) !important;
+  font-family: var(--font-mono);
+}
+
+.ant-card .ant-card-body {
+  color: var(--color-text) !important;
+}
+
+.ant-input, .ant-input-number, .ant-select-selector {
+  background: var(--color-bg) !important;
+  border-color: var(--color-border) !important;
+  color: var(--color-text) !important;
+}
+
+.ant-modal .ant-modal-content {
+  background: var(--color-surface) !important;
+  border: 1px solid var(--color-border);
+}
+
+.ant-modal .ant-modal-header {
+  background: var(--color-surface) !important;
+  border-color: var(--color-border) !important;
+}
+
+.ant-modal .ant-modal-title {
+  color: var(--color-green) !important;
+  font-family: var(--font-mono);
+}
+
+.ant-tag {
+  font-family: var(--font-mono);
+}
+
+.ant-progress .ant-progress-text {
+  color: var(--color-text) !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-green-dim);
+}
